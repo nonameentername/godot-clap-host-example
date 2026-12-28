@@ -5,7 +5,7 @@ Simple example Godot project that uses [godot-audio-plugin-host](https://github.
 
 Currently works with Godot v4.8 stable release.
 
-The default layout uses `Nekobi` (`/usr/lib/clap/Nekobi.clap#studio.kx.distrho.Nekobi` from `dpf-plugins-clap`), or you can select any installed CLAP plugin in the **Audio Plugins** dock.
+The default layout uses `Nekobi` (`clap://studio.kx.distrho.Nekobi` from `dpf-plugins-clap`), or you can select any installed CLAP plugin in the **Audio Plugins** dock.
 
 build
 -----

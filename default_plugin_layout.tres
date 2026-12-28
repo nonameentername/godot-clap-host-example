@@ -2,4 +2,4 @@
 
 [resource]
 plugin/0/volume_db = -12.0
-plugin/0/uri = "/usr/lib/clap/Nekobi.clap#studio.kx.distrho.Nekobi"
+plugin/0/uri = "clap://studio.kx.distrho.Nekobi"
